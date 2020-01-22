@@ -49,4 +49,6 @@ So for example, a single entry looks like this:
 2014-01-09T06:16:53.916977+00:00 heroku[router]: at=info method=GET path=/api/users/1538823671/count_pending_messages host=mygame.heroku.com fwd="208.54.86.162" dyno=web.11 connect=7ms service=9ms status=200 bytes=33
 ```
 
-You can find a sample shortened log file [here](https://gist.githubusercontent.com/bss/6dbc7d4d6d2860c7ecded3d21098076a/raw/244045d24337e342e35b85ec1924bca8425fce2e/sample.small.log). A longer version of a log file can be found [here](https://gist.githubusercontent.com/bss/1d7b8024451dd45feb5f17e148dacee5/raw/b02adc43edb43a44b6c9c9c34626243fd8171d4e/sample.log)
+You can find a sample shortened log file [here](https://gist.githubusercontent.com/bss/6dbc7d4d6d2860c7ecded3d21098076a/raw/244045d24337e342e35b85ec1924bca8425fce2e/sample.small.log). 
+
+A longer version of a log file can be found [here](https://gist.githubusercontent.com/bss/1d7b8024451dd45feb5f17e148dacee5/raw/b02adc43edb43a44b6c9c9c34626243fd8171d4e/sample.log).
