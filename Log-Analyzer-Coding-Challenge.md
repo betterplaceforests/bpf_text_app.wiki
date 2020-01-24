@@ -12,7 +12,7 @@ GET /api/users/{user_id}/get_friends_score
 POST /api/users/{user_id}
 GET /api/users/{user_id}
 ``` 
-Where `user_id` si the user ID fo the users calling the backend.
+Where `user_id` is the user ID fo the users calling the backend.
 
 The solution should output a small analysis of the sample log containing the following for each of the URLs above:
 
